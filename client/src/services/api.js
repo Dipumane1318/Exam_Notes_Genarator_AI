@@ -38,7 +38,7 @@ export const downloadPdf = async (result) => {
         const url = window.URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "ExamNotesAI.pdf";
+        link.download = "Exam_Notes_Generator_AI.pdf";
         link.click();
         window.URL.revokeObjectURL(url);
     } catch (error) {

@@ -41,7 +41,7 @@ flex items-center justify-between px-8 py-4"
       <div className="flex items-center gap-3">
         <img src={logo} alt="examnotes" className="w-9 h-9" />
         <span className="text-lg hidden md:block font-semibold text-white">
-          ExamNotes <span className="text-gray-400">AI</span>
+          Exam Notes Generator <span className="text-gray-400">AI</span>
         </span>
       </div>
 
@@ -139,6 +139,16 @@ rounded-full bg-white text-xs font-bold"
             p-4 text-white"
               >
                 <MenuItem text="History" onClick={()=>{setShowProfile(false); navigate("/history")}}/>
+                <div className="h-px bg-white/10 mx-3"/>
+                <a
+                  href="https://github.com/Dipumane1318"
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => setShowProfile(false)}
+                  className="block w-full text-left px-5 py-3 text-sm text-gray-200 hover:text-white hover:bg-white/10 transition-colors rounded-lg"
+                >
+                  GitHub Profile
+                </a>
                 <div className="h-px bg-white/10 mx-3"/>
                 <MenuItem text="sign out" red onClick={handleSignOut}/>
               </motion.div>
